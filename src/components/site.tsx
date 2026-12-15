@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, Mail, Menu, Sparkles, Terminal, X, Zap } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, Menu, Sparkles, Terminal, X, Zap } from "lucide-react";
 import { useState } from "react";
 
 const projects = [
@@ -94,7 +94,7 @@ export function Site() {
       </section>
 
       <section id="contact" className="relative scroll-mt-24 border-t border-white/[.07] px-5 py-28 md:px-8 md:py-36">
-        <div className="mx-auto max-w-7xl text-center"><p className="section-label">05 / Contato</p><h2 className="mx-auto mt-6 max-w-4xl text-5xl font-bold tracking-[-.05em] md:text-7xl">Toda conexão começa com um <span className="text-gradient">olá.</span></h2><p className="mx-auto mt-6 max-w-lg text-sm leading-7 text-white/45">Ideias, projetos, tecnologia ou simplesmente uma boa conversa. As portas estão abertas.</p><div className="mt-10 flex flex-wrap justify-center gap-3"><a href="https://github.com/RenanSoaresTrindade" target="_blank" rel="noreferrer" className="rounded-full border border-white/15 px-6 py-3 text-sm text-white/75 transition hover:border-[#9b6dff]/50 hover:text-white"><Github className="mr-2 inline" size={16}/> GitHub <ArrowUpRight className="ml-1 inline" size={13}/></a><a href="mailto:contato@example.com" className="rounded-full bg-[#a487ff] px-6 py-3 text-sm font-semibold text-[#090711] transition hover:bg-[#c0adff]"><Mail className="mr-2 inline" size={16}/> E-mail <ArrowUpRight className="ml-1 inline" size={13}/></a></div><p className="mt-5 text-[10px] text-white/25">E-mail provisório — configurar antes da publicação.</p></div>
+        <div className="mx-auto max-w-7xl text-center"><p className="section-label">05 / Contato</p><h2 className="mx-auto mt-6 max-w-4xl text-5xl font-bold tracking-[-.05em] md:text-7xl">Toda conexão começa com um <span className="text-gradient">olá.</span></h2><p className="mx-auto mt-6 max-w-lg text-sm leading-7 text-white/45">Ideias, projetos, tecnologia ou simplesmente uma boa conversa. As portas estão abertas.</p><div className="mt-10 flex flex-wrap justify-center gap-3"><a href="https://github.com/RenanSoaresTrindade" target="_blank" rel="noreferrer" className="rounded-full border border-white/15 px-6 py-3 text-sm text-white/75 transition hover:border-[#9b6dff]/50 hover:text-white"><Github className="mr-2 inline" size={16}/> GitHub <ArrowUpRight className="ml-1 inline" size={13}/></a></div><p className="mt-5 text-[10px] text-white/25">Novos canais de contato serão adicionados antes da publicação.</p></div>
       </section>
 
       <footer className="border-t border-white/[.07] px-5 py-7 md:px-8"><div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left"><a href="#home" className="font-mono text-sm font-black tracking-[.16em]">WANYBALL<span className="text-[#47e8ef]">.</span></a><p className="text-[10px] text-white/30">BUILDING IDEAS. EXPLORING TECHNOLOGY. CREATING POSSIBILITIES.</p><p className="text-[10px] text-white/30">© {new Date().getFullYear()} WANYBALL</p></div></footer>
