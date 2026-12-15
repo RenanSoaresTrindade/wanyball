@@ -5,7 +5,6 @@ export const metadata: Metadata = {
   title: "WANYBALL — Digital Universe",
   description: "Tecnologia, personalidade e criatividade. O universo digital de Renan Soares.",
   applicationName: "WANYBALL",
-  metadataBase: new URL("https://example.com"),
   openGraph: {
     title: "WANYBALL — Digital Universe",
     description: "Building ideas. Exploring technology. Creating possibilities.",
