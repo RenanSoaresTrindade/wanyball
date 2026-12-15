@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, Globe2, Layers3, Mail, Menu, Sparkles, Terminal, X, Zap } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, Mail, Menu, Sparkles, Terminal, X, Zap } from "lucide-react";
 import { useState } from "react";
 
 const projects = [
